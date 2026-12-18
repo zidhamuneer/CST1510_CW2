@@ -1,5 +1,6 @@
 ipykernel
 pandas
+numpy
 matplotlib
 requests
 bcrypt
@@ -7,4 +8,3 @@ streamlit>=1.28
 openai>=1.0
 pytest
 seaborn
-streamlit
