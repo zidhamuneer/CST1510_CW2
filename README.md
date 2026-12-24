@@ -1,6 +1,9 @@
 # CST1510 Data App
 The CST1510 Data App is made using Streamlit. It helps users view, search, sort and manage data easily. Users can also create an account and log in, view charts and graphs, manage data in the database, and use the Ask AI feature to ask questions about the dataset.
 
+Live app:
+https://cst1510cw2-hyduertgvq5ra6s5gdxd6w.streamlit.app/
+
 **Data:** COVID-19 by country from disease.sh
 
 https://disease.sh/v3/covid-19/countries
