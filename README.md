@@ -5,7 +5,7 @@ The CST1510 Data App is made using Streamlit. It helps users view, search, sort 
 
 https://cst1510cw2-hyduertgvq5ra6s5gdxd6w.streamlit.app/
 
-The app is deployed on Streamlit Community Cloud Click the above link.
+The app is deployed on Streamlit Community Cloud.
 
 **Data:** COVID-19 by country from disease.sh
 
