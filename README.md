@@ -3,7 +3,7 @@ The CST1510 Data App is made using Streamlit. It helps users view, search, sort 
 
 **Live app:**
 
-https://cst1510cw2-hyduertgvq5ra6s5gdxd6w.streamlit.app/
+https://cst1510cw2-utycbo4y8r7xu7tzkz3pek.streamlit.app/
 
 The app is deployed on Streamlit Community Cloud.
 
